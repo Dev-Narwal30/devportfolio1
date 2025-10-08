@@ -29,5 +29,5 @@ labassignment1/
 3. Test navigation links and form fields.
 
 ## Author
-**Shubham Chaprana**  
+**Dev Narwal**  
 Web Development Assignment – 2025
